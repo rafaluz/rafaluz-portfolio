@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-sora);
+  --color-ink: #07090d;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-ink);
+  color: #e7e9ee;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgb(255 255 255 / 0.2);
+}
+
+/* ---------- Fundo pontilhado iluminado pelo mouse ---------- */
+.spotlight {
+  --mx: -1000px;
+  --my: -1000px;
+  position: relative;
+}
+.spotlight .dots,
+.spotlight .dots-lit,
+.spotlight .glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.spotlight .dots {
+  background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1.4px);
+  background-size: 22px 22px;
+}
+.spotlight .dots-lit {
+  background-image: radial-gradient(rgb(255 255 255 / 0.75) 1.2px, transparent 1.8px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(240px circle at var(--mx) var(--my), #000 0%, transparent 100%);
+  mask-image: radial-gradient(240px circle at var(--mx) var(--my), #000 0%, transparent 100%);
+}
+.spotlight .glow {
+  background: radial-gradient(520px circle at var(--mx) var(--my), rgb(120 140 255 / 0.07), transparent 70%);
+}
+
+/* Card que acende com o mouse (borda + brilho interno) */
+.glow-card {
+  --cx: -500px;
+  --cy: -500px;
+  --c: 255 255 255;
+  position: relative;
+  border-radius: 1.25rem;
+  padding: 1px;
+  background:
+    radial-gradient(260px circle at var(--cx) var(--cy), rgb(var(--c) / 0.85), transparent 65%),
+    rgb(255 255 255 / 0.08);
+}
+.glow-card > .glow-inner {
+  position: relative;
+  height: 100%;
+  border-radius: calc(1.25rem - 1px);
+  background: #0c0f15;
+  overflow: hidden;
+}
+.glow-card > .glow-inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(380px circle at var(--cx) var(--cy), rgb(var(--c) / 0.10), transparent 60%);
+  pointer-events: none;
+}
+
+/* Rolagem automática de print de página inteira dentro do mockup */
+.scroll-shot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  transform: translateY(0);
+  /* volta rápida ao tirar o mouse */
+  transition: top 1.5s cubic-bezier(0.22, 1, 0.36, 1), transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .scroll-shot {
+  top: 100%;
+  transform: translateY(-100%);
+  /* descida: começa logo e leva 4 s até o fim da página */
+  transition-duration: 4s;
+  transition-timing-function: cubic-bezier(0.33, 0, 0.4, 1);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-shot { transition: none; }
+}

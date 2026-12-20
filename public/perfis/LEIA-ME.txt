@@ -1,0 +1,3 @@
+Coloque aqui suas fotos de perfil (quadradas, ~800x800):
+professor.jpg, backend.jpg, frontend.jpg, dados.jpg, visao.jpg
+Depois, em src/data/profile.ts, troque `photo: null` por `photo: "/perfis/professor.jpg"` (etc.).

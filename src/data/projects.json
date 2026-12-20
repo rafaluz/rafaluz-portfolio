@@ -1,0 +1,1277 @@
+{
+  "categories": [
+    {
+      "id": "todos",
+      "label": "Todos"
+    },
+    {
+      "id": "web",
+      "label": "Sistemas Web"
+    },
+    {
+      "id": "mobile",
+      "label": "Apps Mobile"
+    },
+    {
+      "id": "dados-visao",
+      "label": "Dados e Visão Computacional"
+    }
+  ],
+  "projects": [
+    {
+      "id": "vocare-sites",
+      "title": "Vocare Sites",
+      "subtitle": "Plataforma de criação de sites e gestão de orçamentos",
+      "categories": [
+        "web"
+      ],
+      "year": "2024–atual",
+      "color": "#3b82f6",
+      "description": "Empresa de desenvolvimento web e automação. Site institucional, catálogo de modelos e painel administrativo para receber, acompanhar e aprovar orçamentos de clientes. Inclui administração de VPS, Docker, Nginx, domínios e certificados SSL.",
+      "techs": [
+        "Django",
+        "PostgreSQL",
+        "Bootstrap",
+        "Docker",
+        "Nginx",
+        "n8n",
+        "WordPress"
+      ],
+      "images": [
+        {
+          "src": "/projetos/vocare-sites/site-completo.jpg",
+          "label": "Site",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/vocare-sites/modelos.jpg",
+          "label": "Modelos"
+        },
+        {
+          "src": "/projetos/vocare-sites/dashboard.jpg",
+          "label": "Dashboard"
+        },
+        {
+          "src": "/projetos/vocare-sites/orcamentos.jpg",
+          "label": "Orçamentos"
+        },
+        {
+          "src": "/projetos/vocare-sites/novo-orcamento.jpg",
+          "label": "Novo orçamento"
+        },
+        {
+          "src": "/projetos/vocare-sites/detalhes-orcamento.jpg",
+          "label": "Detalhes"
+        },
+        {
+          "src": "/projetos/vocare-sites/login.jpg",
+          "label": "Login"
+        }
+      ],
+      "cover": "/projetos/vocare-sites/capa.jpg",
+      "liveUrl": "https://vocareia.com.br",
+      "repoUrl": "https://github.com/rafaluz/vocaresites",
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": []
+    },
+    {
+      "id": "evolutio",
+      "title": "Evolutio",
+      "subtitle": "Planos de estudo para concursos com mentor e IA",
+      "categories": [
+        "web"
+      ],
+      "year": "2026",
+      "color": "#22c55e",
+      "description": "Plataforma para mentorias de concursos. O mentor importa o conteúdo do edital, faz o diagnóstico do aluno e gera um plano de estudos com sugestões da IA. O aluno segue o plano semanal, cronometra as sessões e acompanha o próprio desempenho em relatórios.",
+      "techs": [
+        "FastAPI",
+        "Python",
+        "React",
+        "Vite",
+        "LangChain"
+      ],
+      "images": [
+        {
+          "src": "/projetos/evolutio/02-mentor-dashboard.webp",
+          "label": "Painel do mentor"
+        },
+        {
+          "src": "/projetos/evolutio/06-mentor-criar-plano-com-ia.webp",
+          "label": "Plano com IA"
+        },
+        {
+          "src": "/projetos/evolutio/07-mentor-sugestao-da-ia.webp",
+          "label": "Sugestão da IA"
+        },
+        {
+          "src": "/projetos/evolutio/08-mentor-acompanhamento.webp",
+          "label": "Acompanhamento",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/evolutio/12-aluno-dashboard.webp",
+          "label": "Painel do aluno"
+        },
+        {
+          "src": "/projetos/evolutio/16-aluno-plano-semanal.webp",
+          "label": "Plano semanal",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/evolutio/17-aluno-cronometro-de-estudo.webp",
+          "label": "Cronômetro"
+        },
+        {
+          "src": "/projetos/evolutio/18-aluno-relatorio.webp",
+          "label": "Relatório",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/evolutio/01-login.webp",
+          "label": "Login"
+        }
+      ],
+      "cover": "/projetos/evolutio/02-mentor-dashboard.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [
+        [
+          "Edital",
+          "Importação do conteúdo"
+        ],
+        [
+          "Diagnóstico",
+          "Nível do aluno por assunto"
+        ],
+        [
+          "Plano com IA",
+          "Sugestão revisada pelo mentor"
+        ],
+        [
+          "Rotina do aluno",
+          "Plano semanal e cronômetro"
+        ],
+        [
+          "Acompanhamento",
+          "Relatórios e reajuste do plano"
+        ]
+      ],
+      "extraLinks": []
+    },
+    {
+      "id": "ssp-pi",
+      "title": "Dados SSP-PI",
+      "subtitle": "Plataforma de visualização de dados de segurança pública",
+      "categories": [
+        "dados-visao",
+        "web"
+      ],
+      "year": "2024–2025",
+      "color": "#a78bfa",
+      "description": "Os dados vinham de órgãos diferentes, sem padronização, o que dificultava identificar tendências e apoiar políticas públicas.",
+      "techs": [
+        "React",
+        "Node.js",
+        "Metabase",
+        "PostgreSQL",
+        "Docker",
+        "SQL"
+      ],
+      "images": [
+        {
+          "src": "/projetos/ssp-pi/ssp-pi-home.webp",
+          "label": "Início"
+        },
+        {
+          "src": "/projetos/ssp-pi/pagina-inteira-inicio.webp",
+          "label": "Página inicial",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/ssp-pi/tela-2025-01-10-111539.webp",
+          "label": "Painel 1"
+        },
+        {
+          "src": "/projetos/ssp-pi/tela-2025-01-10-111648.webp",
+          "label": "Painel 2"
+        },
+        {
+          "src": "/projetos/ssp-pi/tela-2025-01-10-111805.webp",
+          "label": "Painel 3"
+        },
+        {
+          "src": "/projetos/ssp-pi/ssp-prototipo-figma.webp",
+          "label": "Protótipo no Figma",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/ssp-pi/ssp-pi-home.webp",
+      "liveUrl": "https://dados.ssp.pi.gov.br",
+      "repoUrl": null,
+      "result": "Portal público, com painéis abertos a qualquer cidadão.",
+      "role": "Participei do desenvolvimento do site e dos painéis, com integração e limpeza de dados de várias fontes, consultas SQL e rotinas de atualização.",
+      "flow": [
+        [
+          "Fontes institucionais",
+          "Bases de diferentes órgãos"
+        ],
+        [
+          "Integração e limpeza",
+          "Padronização e SQL"
+        ],
+        [
+          "PostgreSQL",
+          "Base única para análise"
+        ],
+        [
+          "Metabase",
+          "Painéis com atualização automática"
+        ],
+        [
+          "Portal aberto",
+          "Acesso direto pelo cidadão"
+        ]
+      ],
+      "extraLinks": []
+    },
+    {
+      "id": "teto",
+      "title": "Teto",
+      "subtitle": "App Android de controle de gastos com tetos semanais",
+      "categories": [
+        "mobile"
+      ],
+      "year": "2026",
+      "color": "#34d399",
+      "description": "Cada categoria de gasto recebe um teto semanal, e o que sobra no fim da semana vai para um cofrinho. O app também registra caixinhas de investimento com aportes e saques, cartões e bancos, e mostra o histórico semana a semana.",
+      "techs": [
+        "Flutter",
+        "Dart",
+        "Android",
+        "Armazenamento local",
+        "Testes automatizados"
+      ],
+      "images": [
+        {
+          "src": "/projetos/teto/01-inicio.webp",
+          "label": "Início",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/teto/02-historico.webp",
+          "label": "Histórico",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/teto/05-cofrinho.webp",
+          "label": "Cofrinho",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/teto/03-investimentos.webp",
+          "label": "Investimentos",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/teto/04-relatorio.webp",
+          "label": "Relatório semanal",
+          "fit": "phone"
+        }
+      ],
+      "cover": "/projetos/teto/01-inicio.webp",
+      "liveUrl": null,
+      "repoUrl": "https://github.com/rafaluz/teto-controle-de-gastos",
+      "result": "Cerca de 185 testes automatizados cobrindo as regras do app.",
+      "role": null,
+      "flow": [
+        [
+          "Configuração do mês",
+          "Categorias e teto semanal"
+        ],
+        [
+          "Lançamentos",
+          "Gastos do dia a dia"
+        ],
+        [
+          "Fim da semana",
+          "Sobra vai para o cofrinho"
+        ],
+        [
+          "Histórico",
+          "Semanas, caixinhas e backup em JSON"
+        ]
+      ],
+      "extraLinks": [],
+      "note": "Telas geradas com dados fictícios."
+    },
+    {
+      "id": "pathovision",
+      "title": "PathoVision",
+      "subtitle": "Diagnóstico com IA em imagens microscópicas",
+      "categories": [
+        "dados-visao",
+        "web"
+      ],
+      "year": "2025–atual",
+      "color": "#f472b6",
+      "description": "O diagnóstico de leishmaniose visceral por microscopia depende da leitura manual de lâminas. A plataforma recebe a imagem, escolhe o modelo e entrega ao especialista as células detectadas.",
+      "techs": [
+        "Python",
+        "TensorFlow",
+        "Fine-tuning",
+        "Django REST",
+        "Vue.js",
+        "Tailwind CSS"
+      ],
+      "images": [
+        {
+          "src": "/projetos/pathovision/06-analise-ampliada.webp",
+          "label": "Detecções ampliadas",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/05-analise-da-imagem.webp",
+          "label": "Análise da imagem",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/04-lamina-detalhes.webp",
+          "label": "Imagens da lâmina",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/03-laminas.webp",
+          "label": "Lâminas",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/07-captura-automatica.webp",
+          "label": "Captura automática",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/02-acoes-rapidas.webp",
+          "label": "Início",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/pathovision/08-laboratorios.webp",
+          "label": "Laboratórios",
+          "fit": "wide"
+        }
+      ],
+      "cover": "/projetos/pathovision/06-analise-ampliada.webp",
+      "liveUrl": "https://app.pathovision.com.br",
+      "repoUrl": null,
+      "result": "82,2% de precisão do modelo de detecção integrado para leishmaniose canina (artigo da equipe no SBCAS 2025).",
+      "role": "Trabalho nos modelos de detecção de macrófagos e participo do desenvolvimento da API.",
+      "flow": [
+        [
+          "Lâmina",
+          "Imagem do microscópio"
+        ],
+        [
+          "API",
+          "Recebe a imagem e escolhe o modelo"
+        ],
+        [
+          "Detecção",
+          "Localiza as células de interesse"
+        ],
+        [
+          "Interface web",
+          "Resultado para o especialista"
+        ]
+      ],
+      "extraLinks": [
+        [
+          "Artigo do sistema",
+          "https://doi.org/10.5753/sbcas.2025.7908"
+        ]
+      ]
+    },
+    {
+      "id": "examinia",
+      "title": "Examinia",
+      "subtitle": "Correção de provas pelo celular, da leitura do gabarito ao resultado",
+      "categories": [
+        "mobile",
+        "web",
+        "dados-visao"
+      ],
+      "year": "2026",
+      "color": "#06b6d4",
+      "description": "Protótipo no Figma de um produto em duas partes. No app, o professor lê o QR code da prova e fotografa o cartão-resposta, que é corrigido na hora. No sistema web, a instituição organiza disciplinas, turmas, provas e um banco de questões.",
+      "techs": [
+        "Figma",
+        "UI/UX",
+        "FastAPI",
+        "React"
+      ],
+      "images": [
+        {
+          "src": "/projetos/examinia/web-01-dashboard.webp",
+          "label": "Web: painel"
+        },
+        {
+          "src": "/projetos/examinia/app-02-dashboard.webp",
+          "label": "App: início",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/examinia/app-03-ler-qrcode.webp",
+          "label": "App: QR code",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/examinia/app-04-ler-gabarito.webp",
+          "label": "App: gabarito",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/examinia/app-05-respostas-do-gabarito.webp",
+          "label": "App: correção",
+          "fit": "phone"
+        },
+        {
+          "src": "/projetos/examinia/web-07-provas-versao-2.webp",
+          "label": "Web: provas"
+        },
+        {
+          "src": "/projetos/examinia/web-08-provas-cadastrar.webp",
+          "label": "Web: nova prova",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/examinia/web-10-provas-pesquisar-questoes.webp",
+          "label": "Web: banco de questões",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/examinia/web-01-dashboard.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": "Prototipei as telas no Figma. O desenvolvimento está em andamento com FastAPI e React; aqui aparecem os protótipos.",
+      "flow": [
+        [
+          "QR code",
+          "Identifica a prova"
+        ],
+        [
+          "Foto do gabarito",
+          "Leitura das marcações"
+        ],
+        [
+          "Correção",
+          "Notas na hora"
+        ],
+        [
+          "Sistema web",
+          "Provas, turmas e questões"
+        ]
+      ],
+      "extraLinks": [],
+      "note": "Protótipo de interface no Figma."
+    },
+    {
+      "id": "reserva-salas",
+      "title": "Reserva de Salas",
+      "subtitle": "Mapa de salas e reservas do campus",
+      "categories": [
+        "web"
+      ],
+      "year": "2017–2019",
+      "color": "#facc15",
+      "description": "Reservas de salas para aulas e eventos, com mapa de ocupação por bloco, horários de cada sala, aprovação das solicitações e relatórios.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/reserva-salas/06-mapa-de-salas-completo.webp",
+          "label": "Mapa de salas"
+        },
+        {
+          "src": "/projetos/reserva-salas/01-reservas.webp",
+          "label": "Reservas"
+        },
+        {
+          "src": "/projetos/reserva-salas/11-mapa-horarios-da-sala.webp",
+          "label": "Horários da sala"
+        },
+        {
+          "src": "/projetos/reserva-salas/02-nova-reserva.webp",
+          "label": "Nova reserva"
+        },
+        {
+          "src": "/projetos/reserva-salas/09-relatorio.webp",
+          "label": "Relatório"
+        }
+      ],
+      "cover": "/projetos/reserva-salas/06-mapa-de-salas-completo.webp",
+      "liveUrl": "https://patrimonio.picos.ufpi.br/",
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "predpeso",
+      "title": "PredPeso",
+      "subtitle": "Monitoramento de peso de pequenos ruminantes",
+      "categories": [
+        "web",
+        "dados-visao"
+      ],
+      "year": "2024",
+      "color": "#f59e0b",
+      "description": "Pesar ovinos e caprinos um a um exige equipamento e manejo dos animais. A plataforma estima o peso a partir de imagens de profundidade capturadas sobre o animal.",
+      "techs": [
+        "Django",
+        "Django REST",
+        "Simple JWT",
+        "U-Net",
+        "EfficientNetB1",
+        "Scikit-learn"
+      ],
+      "images": [
+        {
+          "src": "/projetos/predpeso/tela-2024-07-11-202319.webp",
+          "label": "Segmentação e peso"
+        },
+        {
+          "src": "/projetos/predpeso/tela-2024-07-11-202004.webp",
+          "label": "Painel"
+        },
+        {
+          "src": "/projetos/predpeso/tela-2024-07-11-202057.webp",
+          "label": "Fazendas"
+        },
+        {
+          "src": "/projetos/predpeso/tela-2024-07-11-202214.webp",
+          "label": "Animais"
+        },
+        {
+          "src": "/projetos/predpeso/tela-2024-07-11-202137.webp",
+          "label": "Cadastro"
+        }
+      ],
+      "cover": "/projetos/predpeso/tela-2024-07-11-202319.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": "Erro médio de 2,65 kg na estimativa de peso, com R² de 0,81.",
+      "role": "Primeiro autor do artigo da plataforma, que une sistema web, API e modelos de IA.",
+      "flow": [
+        [
+          "Câmera sobre o animal",
+          "Kinect v2 + Raspberry Pi"
+        ],
+        [
+          "API autenticada",
+          "Envio da imagem"
+        ],
+        [
+          "U-Net",
+          "Separa o animal do fundo"
+        ],
+        [
+          "EfficientNetB1 + GBoost",
+          "Estimam o peso"
+        ],
+        [
+          "Sistema web",
+          "Histórico e acompanhamento"
+        ]
+      ],
+      "extraLinks": [
+        [
+          "Ler o artigo",
+          "https://doi.org/10.5753/eniac.2025.12277"
+        ]
+      ]
+    },
+    {
+      "id": "advogado-criminalista",
+      "title": "Advocacia Criminal",
+      "subtitle": "Landing page para escritório de advocacia",
+      "categories": [
+        "web"
+      ],
+      "year": "2025",
+      "color": "#c8a35a",
+      "description": "Site institucional para advogado criminalista com foco em credibilidade e conversão: hero com chamada para WhatsApp, áreas de atuação, prova social em números e seção de dúvidas frequentes.",
+      "techs": [
+        "Landing page",
+        "Responsivo",
+        "SEO",
+        "WhatsApp CTA"
+      ],
+      "images": [
+        {
+          "src": "/projetos/advogado-criminalista/site-completo.jpg",
+          "label": "Página completa",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/advogado-criminalista/capa.jpg",
+      "liveUrl": "https://portfolioadvogado.netlify.app",
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": []
+    },
+    {
+      "id": "medico-neurologista",
+      "title": "Neurologia",
+      "subtitle": "Site para médico neurologista",
+      "categories": [
+        "web"
+      ],
+      "year": "2025",
+      "color": "#10b981",
+      "description": "Site para consultório de neurologia com identidade sóbria, agendamento de consultas, abordagens de tratamento e seção de dúvidas. Pensado para transmitir confiança e facilitar o primeiro contato do paciente.",
+      "techs": [
+        "Landing page",
+        "Responsivo",
+        "SEO",
+        "Agendamento"
+      ],
+      "images": [
+        {
+          "src": "/projetos/medico-neurologista/site-completo.jpg",
+          "label": "Página completa",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/medico-neurologista/capa.jpg",
+      "liveUrl": "https://portfoliomediconeurologista.netlify.app",
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": []
+    },
+    {
+      "id": "vocare-trader",
+      "title": "Vocare Trader",
+      "subtitle": "Página de vendas para mentoria de day trade",
+      "categories": [
+        "web"
+      ],
+      "year": "2025",
+      "color": "#38bdf8",
+      "description": "Página de captação para grupo de operações ao vivo: método, treinamento, resultados e FAQ, com chamada direta para o WhatsApp e destaque para números do trader.",
+      "techs": [
+        "Landing page",
+        "Responsivo",
+        "Copywriting",
+        "WhatsApp CTA"
+      ],
+      "images": [
+        {
+          "src": "/projetos/vocare-trader/site-completo.jpg",
+          "label": "Página completa",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/vocare-trader/capa.jpg",
+      "liveUrl": "https://portfoliodaytrader.netlify.app",
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": []
+    },
+    {
+      "id": "figma-aulas",
+      "title": "Protótipos no Figma",
+      "subtitle": "Mambee Bootcamp e site da turma InfoWeb 2021",
+      "categories": [
+        "web"
+      ],
+      "year": "2021",
+      "color": "#f472b6",
+      "description": "Dois sites prototipados no Figma e depois desenvolvidos com alunos do IFPI: o site do Mambee Bootcamp, que está no ar, e a página da turma InfoWeb 2021.",
+      "techs": [
+        "Figma",
+        "UI/UX",
+        "HTML",
+        "CSS"
+      ],
+      "images": [
+        {
+          "src": "/projetos/figma-aulas/mambee-bootcamp-prototipo-figma.webp",
+          "label": "Mambee Bootcamp",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/figma-aulas/site-2021.1.webp",
+          "label": "Site da turma InfoWeb 2021",
+          "scroll": true
+        }
+      ],
+      "cover": "/projetos/figma-aulas/mambee-bootcamp-prototipo-figma.webp",
+      "liveUrl": null,
+      "repoUrl": "https://github.com/rafaluz/mambeebootcamp",
+      "result": null,
+      "role": "Projetos feitos com alunos no IFPI.",
+      "flow": [],
+      "extraLinks": [
+        [
+          "Site do Mambee Bootcamp",
+          "https://mambeebootcamp.netlify.app"
+        ]
+      ],
+      "org": "IFPI"
+    },
+    {
+      "id": "melanoma",
+      "title": "Segmentação de Melanoma",
+      "subtitle": "Pesquisa de mestrado em imagens dermatoscópicas",
+      "categories": [
+        "dados-visao"
+      ],
+      "year": "2019–2021",
+      "color": "#fb7185",
+      "description": "Isolar a lesão na imagem é etapa essencial para o diagnóstico automático do melanoma. Pesquisa com transferência de aprendizado e ajuste fino em três bases públicas.",
+      "techs": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "U-Net",
+        "LinkNet",
+        "Scikit-Image"
+      ],
+      "images": [
+        {
+          "src": "/projetos/melanoma/resultados.webp",
+          "label": "Resultados",
+          "fit": "wide"
+        },
+        {
+          "src": "/projetos/melanoma/metodologia.webp",
+          "label": "Metodologia",
+          "fit": "wide"
+        }
+      ],
+      "cover": "/projetos/melanoma/resultados.webp",
+      "liveUrl": null,
+      "repoUrl": "https://github.com/rafaluz/skin-seg-unet-linknet",
+      "result": "Dice médio de 0,923 na base PH2, com U-Net.",
+      "role": "Conduzi a pesquisa no mestrado, como primeiro autor, e publiquei o código dos experimentos.",
+      "flow": [
+        [
+          "Três bases públicas",
+          "PH2, ISIC 2018 e DermIS"
+        ],
+        [
+          "Transfer learning",
+          "Pré-treino e ajuste fino"
+        ],
+        [
+          "U-Net e LinkNet",
+          "Segmentação da lesão"
+        ],
+        [
+          "Combinação de bases",
+          "Teste de generalização"
+        ]
+      ],
+      "extraLinks": [
+        [
+          "Ler o artigo",
+          "https://doi.org/10.1007/s00530-021-00840-3"
+        ]
+      ]
+    },
+    {
+      "id": "mercado-financeiro",
+      "title": "ML no Mercado Financeiro",
+      "subtitle": "Análise de dados e previsão de movimentos",
+      "categories": [
+        "dados-visao"
+      ],
+      "year": "2023–2024",
+      "color": "#22d3ee",
+      "description": "Projeto de pesquisa no IFPI, sob minha coordenação, com técnicas de machine learning para identificar padrões, prever movimentos de mercado e apoiar a tomada de decisão em uma carteira de ações.",
+      "techs": [
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "images": [
+        {
+          "src": "/projetos/mercado-financeiro/precos-normalizados.webp",
+          "label": "Preços normalizados",
+          "fit": "wide"
+        }
+      ],
+      "cover": "/projetos/mercado-financeiro/precos-normalizados.webp",
+      "liveUrl": null,
+      "repoUrl": "https://github.com/rafaluz/carteiraDeAcoes",
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": [],
+      "org": "IFPI"
+    },
+    {
+      "id": "arcane",
+      "title": "Arcane",
+      "subtitle": "Assistente corporativo com IA treinado nos dados da empresa",
+      "categories": [
+        "web"
+      ],
+      "year": "",
+      "color": "#8b5cf6",
+      "description": "A empresa cadastra o próprio conhecimento (páginas do site, textos e documentos) e os funcionários conversam com um assistente que responde com base nesse material, mostrando as fontes usadas em cada resposta.",
+      "techs": [
+        "Django",
+        "Python",
+        "LangChain",
+        "OpenAI API",
+        "FAISS",
+        "Django-Q"
+      ],
+      "images": [
+        {
+          "src": "/projetos/arcane/06-chat-conversa.webp",
+          "label": "Chat"
+        },
+        {
+          "src": "/projetos/arcane/07-fontes-da-resposta.webp",
+          "label": "Fontes da resposta"
+        },
+        {
+          "src": "/projetos/arcane/04-treinamento-da-ia.webp",
+          "label": "Treinamento da IA"
+        },
+        {
+          "src": "/projetos/arcane/03-permissoes.webp",
+          "label": "Permissões"
+        },
+        {
+          "src": "/projetos/arcane/01-login.webp",
+          "label": "Login"
+        }
+      ],
+      "cover": "/projetos/arcane/06-chat-conversa.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [
+        [
+          "Base da empresa",
+          "Site, textos e PDFs"
+        ],
+        [
+          "Embeddings + FAISS",
+          "Conteúdo indexado para busca"
+        ],
+        [
+          "Pergunta do funcionário",
+          "Chat com o assistente"
+        ],
+        [
+          "OpenAI",
+          "Resposta com as fontes visíveis"
+        ]
+      ],
+      "extraLinks": []
+    },
+    {
+      "id": "automacao-whatsapp-n8n",
+      "title": "Agente de IA no WhatsApp",
+      "subtitle": "Automação com n8n, Z-API e LLM",
+      "categories": [
+        "web",
+        "dados-visao"
+      ],
+      "year": "2025",
+      "color": "#ff6d5a",
+      "description": "Fluxo de atendimento automatizado: webhook recebe mensagens do WhatsApp (Z-API), um agente de IA com memória responde usando modelo da Groq e os dados do contato são registrados no Google Sheets.",
+      "techs": [
+        "n8n",
+        "Z-API",
+        "Groq",
+        "LLM",
+        "Google Sheets",
+        "Webhooks"
+      ],
+      "images": [
+        {
+          "src": "/projetos/automacao-whatsapp-n8n/fluxo.png",
+          "label": "Fluxo n8n",
+          "fit": "contain"
+        }
+      ],
+      "cover": "/projetos/automacao-whatsapp-n8n/fluxo.png",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": []
+    },
+    {
+      "id": "cardapio-online",
+      "title": "Cardápio Online",
+      "subtitle": "Cardápios digitais acessados por QR code",
+      "categories": [
+        "web"
+      ],
+      "year": "",
+      "color": "#f97316",
+      "description": "O restaurante monta seus cardápios num painel e gera um QR code para as mesas. O cliente abre o cardápio no celular, sem instalar nada.",
+      "techs": [
+        "Django",
+        "Python",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/cardapio-online/01-pagina-inteira-inicio.webp",
+          "label": "Site",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/cardapio-online/05-meus-cardapios.webp",
+          "label": "Meus cardápios"
+        },
+        {
+          "src": "/projetos/cardapio-online/07-detalhe-cardapio.webp",
+          "label": "Cardápio"
+        },
+        {
+          "src": "/projetos/cardapio-online/08-qrcode.webp",
+          "label": "QR code"
+        },
+        {
+          "src": "/projetos/cardapio-online/06-criar-cardapio.webp",
+          "label": "Novo cardápio"
+        }
+      ],
+      "cover": "/projetos/cardapio-online/01-pagina-inteira-inicio.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": "Desenvolvido com alunos no IFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "IFPI"
+    },
+    {
+      "id": "sinae",
+      "title": "SINAE",
+      "subtitle": "Assistência estudantil da UFPI",
+      "categories": [
+        "web"
+      ],
+      "year": "2017–2019",
+      "color": "#60a5fa",
+      "description": "Gestão dos benefícios de assistência estudantil: cadastro dos estudantes, atendimentos com linha do tempo, questionários socioeconômicos, análise dos processos e ranking dos candidatos.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/sinae/03-estudantes.webp",
+          "label": "Estudantes"
+        },
+        {
+          "src": "/projetos/sinae/12-analise-de-processo.webp",
+          "label": "Análise de processo"
+        },
+        {
+          "src": "/projetos/sinae/08-linha-do-tempo.webp",
+          "label": "Linha do tempo"
+        },
+        {
+          "src": "/projetos/sinae/10-questionario-questoes.webp",
+          "label": "Questionário"
+        },
+        {
+          "src": "/projetos/sinae/14-ranking.webp",
+          "label": "Ranking"
+        },
+        {
+          "src": "/projetos/sinae/06-atendimentos.webp",
+          "label": "Atendimentos"
+        }
+      ],
+      "cover": "/projetos/sinae/03-estudantes.webp",
+      "liveUrl": "https://nae.ufpi.br/",
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "easy-oral-health",
+      "title": "EasyOralHealth",
+      "subtitle": "Atendimento odontológico da UFPI",
+      "categories": [
+        "web"
+      ],
+      "year": "2017–2019",
+      "color": "#2dd4bf",
+      "description": "Agenda de consultas, prontuário do paciente com odontograma, horários dos dentistas e relatórios de atendimento para o setor odontológico.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/easy-oral-health/03-agenda.webp",
+          "label": "Agenda"
+        },
+        {
+          "src": "/projetos/easy-oral-health/08-odontograma.webp",
+          "label": "Odontograma"
+        },
+        {
+          "src": "/projetos/easy-oral-health/05-paciente-detalhes.webp",
+          "label": "Paciente"
+        },
+        {
+          "src": "/projetos/easy-oral-health/12-relatorio-quantitativo.webp",
+          "label": "Relatório"
+        },
+        {
+          "src": "/projetos/easy-oral-health/04-pacientes.webp",
+          "label": "Pacientes"
+        },
+        {
+          "src": "/projetos/easy-oral-health/10-horarios.webp",
+          "label": "Horários"
+        }
+      ],
+      "cover": "/projetos/easy-oral-health/03-agenda.webp",
+      "liveUrl": "http://seod.picos.ufpi.br/",
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "cpppf",
+      "title": "Pré-ENEM Paulo Freire",
+      "subtitle": "Seleção e matrícula do cursinho popular da UFPI",
+      "categories": [
+        "web"
+      ],
+      "year": "2017–2019",
+      "color": "#fb923c",
+      "description": "Inscrição dos candidatos, avaliação e seleção pela equipe, divulgação do resultado e matrícula nas turmas do Cursinho Popular Pré-ENEM Paulo Freire.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/cpppf/03-painel-gerente.webp",
+          "label": "Painel"
+        },
+        {
+          "src": "/projetos/cpppf/06-selecao-candidatos.webp",
+          "label": "Seleção"
+        },
+        {
+          "src": "/projetos/cpppf/07-avaliacao-candidato.webp",
+          "label": "Avaliação"
+        },
+        {
+          "src": "/projetos/cpppf/08-resultado.webp",
+          "label": "Resultado"
+        },
+        {
+          "src": "/projetos/cpppf/09-aluno-turmas-abertas.webp",
+          "label": "Turmas abertas"
+        }
+      ],
+      "cover": "/projetos/cpppf/03-painel-gerente.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "assinter",
+      "title": "Assinter",
+      "subtitle": "Editais da Assessoria Internacional da UFPI",
+      "categories": [
+        "web"
+      ],
+      "year": "2017–2019",
+      "color": "#818cf8",
+      "description": "Publicação de editais de mobilidade e cooperação internacional e acompanhamento das inscrições dos estudantes.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/assinter/06-editais-abertos.webp",
+          "label": "Editais abertos"
+        },
+        {
+          "src": "/projetos/assinter/03-editais.webp",
+          "label": "Editais"
+        },
+        {
+          "src": "/projetos/assinter/05-edital-cadastro.webp",
+          "label": "Novo edital"
+        },
+        {
+          "src": "/projetos/assinter/08-inscricao-detalhes.webp",
+          "label": "Inscrição"
+        },
+        {
+          "src": "/projetos/assinter/02-inicio.webp",
+          "label": "Início"
+        }
+      ],
+      "cover": "/projetos/assinter/06-editais-abertos.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "semex",
+      "title": "SEMEX",
+      "subtitle": "Site e inscrições do Seminário de Extensão e Cultura da UFPI",
+      "categories": [
+        "web"
+      ],
+      "year": "",
+      "color": "#e879f9",
+      "description": "Site do evento e sistema de gestão: inscrição dos participantes, painel administrativo e credenciamento no dia do evento.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/semex/01-site-inicio.webp",
+          "label": "Site"
+        },
+        {
+          "src": "/projetos/semex/01-pagina-inteira-inicio.webp",
+          "label": "Site completo",
+          "scroll": true
+        },
+        {
+          "src": "/projetos/semex/07-painel-administrador.webp",
+          "label": "Painel"
+        },
+        {
+          "src": "/projetos/semex/08-participantes.webp",
+          "label": "Participantes"
+        },
+        {
+          "src": "/projetos/semex/09-credenciamento.webp",
+          "label": "Credenciamento"
+        }
+      ],
+      "cover": "/projetos/semex/01-site-inicio.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": "Participei do desenvolvimento do sistema na UFPI.",
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios.",
+      "org": "UFPI"
+    },
+    {
+      "id": "ccn",
+      "title": "CCN Certificados",
+      "subtitle": "Vendas, agentes e caixa por filial",
+      "categories": [
+        "web"
+      ],
+      "year": "",
+      "color": "#94a3b8",
+      "description": "Controle de vendas feitas por agentes em várias filiais, com caixa geral, retiradas e painel por agente.",
+      "techs": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Bootstrap"
+      ],
+      "images": [
+        {
+          "src": "/projetos/ccn/03-painel-agente.webp",
+          "label": "Painel do agente"
+        },
+        {
+          "src": "/projetos/ccn/06-caixa-geral.webp",
+          "label": "Caixa geral"
+        },
+        {
+          "src": "/projetos/ccn/04-vendas.webp",
+          "label": "Vendas"
+        },
+        {
+          "src": "/projetos/ccn/05-nova-venda.webp",
+          "label": "Nova venda"
+        },
+        {
+          "src": "/projetos/ccn/09-filiais.webp",
+          "label": "Filiais"
+        }
+      ],
+      "cover": "/projetos/ccn/03-painel-agente.webp",
+      "liveUrl": null,
+      "repoUrl": null,
+      "result": null,
+      "role": null,
+      "flow": [],
+      "extraLinks": [],
+      "note": "Prints com dados fictícios."
+    }
+  ]
+}
